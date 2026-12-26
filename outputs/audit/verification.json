@@ -1,0 +1,134 @@
+{
+  "versions": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1"
+  },
+  "saved_model_type": "HistGradientBoostingRegressor",
+  "model_params": {
+    "categorical_features": "from_dtype",
+    "early_stopping": "auto",
+    "interaction_cst": null,
+    "l2_regularization": 2,
+    "learning_rate": 0.08,
+    "loss": "absolute_error",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 240,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 35,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": null,
+    "random_state": 42,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "raw_features": [
+    "pickup",
+    "delivery",
+    "equipment",
+    "distance",
+    "weight",
+    "date"
+  ],
+  "engineered_features": [
+    "pickup",
+    "delivery",
+    "equipment",
+    "distance",
+    "weight",
+    "weekday_sin",
+    "weekday_cos",
+    "year_sin",
+    "year_cos"
+  ],
+  "excluded_fields": [
+    "delivery_lat",
+    "delivery_lon",
+    "load_id",
+    "market_index",
+    "pickup_lat",
+    "pickup_lon",
+    "posted_rate",
+    "quote_signal"
+  ],
+  "excluded_field_perturbation_passed": true,
+  "validation_rows": 12000,
+  "december_rows": 31,
+  "template_order_exact": true,
+  "december_original_inputs_exact": true,
+  "prediction_max_abs_difference": 9.094947017729282e-13,
+  "december_max_abs_difference": 0.0,
+  "validation_prediction_range": [
+    207.33817983502823,
+    6447.526290651554
+  ],
+  "december_prediction_range": [
+    774.0942713618783,
+    803.3150871573793
+  ],
+  "hashes_before": {
+    "score.py": "8da8b6bf3e39078f34c9998d14dcca4f7aa64ad5ddea1ce4449cd362168d2a28",
+    "validation_predictions.csv": "dc9bb17ef26e805a2b5ea08feade40da18724731b28473d73bb062576c49c325",
+    "models/freight_rate.joblib": "7cbe7a1f38523965e00ef4f116d92c68af7b2eb71a02a4dd5619af2c5166e722",
+    "reports/ML_Engineer_Assessment_Report.pdf": "1482c2375048d8acfc1e9b7835d622ee9cb26e24cc8daa8a3f0b25ed4ba3ec31",
+    "outputs/december_predictions.csv": "407a3ea093cfc1eda9a822fca764ba1dde8c8dd900aa1966bb9fe2c9ddcc82f7",
+    "outputs/charts/candidate_december.png": "b189e8a7283b4958c45c15eca7193d7ef866bcac531b65b376eea1d01e1ddcdf",
+    "data/december-chart-inputs.csv": "d4a0cba969e315eae3c967268914960547dc6589568e07bf6182551bdc267e6e",
+    "data/train-test.csv": "892980fd20bac7ac0ca4ec31d3981fca48d52dec88e4f02642ab955f1efb40fe",
+    "data/validation-predictions-template.csv": "79de15adabcf807b8636b9b47ebe964d451fbcb343056c44a2c4b54a219891c6",
+    "data/validation.csv": "f6cdc7c367b397b90b319fc7ad30fd0e1893fd6a714816dda54c303b0fe71151"
+  },
+  "train_only_preprocessing_verified": true,
+  "primary_holdout_metrics_reproduced": true,
+  "top_20_squared_error_share": 0.6468327385052665,
+  "holdout_error_quantiles": {
+    "0.5": 46.957758560713955,
+    "0.75": 93.74580594351471,
+    "0.9": 160.04152543142195,
+    "0.95": 211.76066082463691,
+    "0.99": 1484.5159481314865,
+    "1": 16314.636091417658
+  },
+  "top_20_underpredicted_count": 20,
+  "holdout_city_counts": {
+    "both known": 9523
+  },
+  "stress_test_withheld_cities": [
+    "Albany",
+    "Birmingham",
+    "Dallas",
+    "Greensboro",
+    "Lexington",
+    "Mobile",
+    "Providence",
+    "Shreveport"
+  ],
+  "stress_test_training_rows": 29402,
+  "final_validation_city_counts": {
+    "both known": 10553,
+    "pickup unseen": 725,
+    "delivery unseen": 722
+  },
+  "scorer_passed": true,
+  "scorer_chart_exact_hash_match": true,
+  "hashes_after": {
+    "score.py": "8da8b6bf3e39078f34c9998d14dcca4f7aa64ad5ddea1ce4449cd362168d2a28",
+    "validation_predictions.csv": "dc9bb17ef26e805a2b5ea08feade40da18724731b28473d73bb062576c49c325",
+    "models/freight_rate.joblib": "7cbe7a1f38523965e00ef4f116d92c68af7b2eb71a02a4dd5619af2c5166e722",
+    "reports/ML_Engineer_Assessment_Report.pdf": "1482c2375048d8acfc1e9b7835d622ee9cb26e24cc8daa8a3f0b25ed4ba3ec31",
+    "outputs/december_predictions.csv": "407a3ea093cfc1eda9a822fca764ba1dde8c8dd900aa1966bb9fe2c9ddcc82f7",
+    "outputs/charts/candidate_december.png": "b189e8a7283b4958c45c15eca7193d7ef866bcac531b65b376eea1d01e1ddcdf",
+    "data/december-chart-inputs.csv": "d4a0cba969e315eae3c967268914960547dc6589568e07bf6182551bdc267e6e",
+    "data/train-test.csv": "892980fd20bac7ac0ca4ec31d3981fca48d52dec88e4f02642ab955f1efb40fe",
+    "data/validation-predictions-template.csv": "79de15adabcf807b8636b9b47ebe964d451fbcb343056c44a2c4b54a219891c6",
+    "data/validation.csv": "f6cdc7c367b397b90b319fc7ad30fd0e1893fd6a714816dda54c303b0fe71151"
+  },
+  "protected_files_unchanged": true
+}
